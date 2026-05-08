@@ -1,0 +1,50 @@
+{
+  "name": "BasePunk #7510",
+  "description": "10,000 unique pixel punks on Base.",
+  "image": "https://tess0416.github.io/cryptopunks-images/7510.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Rarity Rank",
+      "value": 4234,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Score",
+      "value": 286.1,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Attribute Count",
+      "value": 5,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Mohawk Thin"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Top Hat"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Mustache"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cigarette"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Big Beard"
+    }
+  ]
+}

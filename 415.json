@@ -1,0 +1,54 @@
+{
+  "name": "BasePunk #415",
+  "description": "10,000 unique pixel punks on Base.",
+  "image": "https://tess0416.github.io/cryptopunks-images/415.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Rarity Rank",
+      "value": 2691,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Score",
+      "value": 1138.51,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Attribute Count",
+      "value": 6,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Purple Hair"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Clown Eyes Blue"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Hot Lipstick"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Frown"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Classic Shades"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Straight Hair Blonde"
+    }
+  ]
+}

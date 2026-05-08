@@ -1,0 +1,54 @@
+{
+  "name": "BasePunk #3540",
+  "description": "10,000 unique pixel punks on Base.",
+  "image": "https://tess0416.github.io/cryptopunks-images/3540.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Rarity Rank",
+      "value": 2377,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Score",
+      "value": 1189.19,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Attribute Count",
+      "value": 6,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Gold Chain"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Frumpy Hair"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Rosy Cheeks"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Luxurious Beard"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Buck Teeth"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Cowboy Hat"
+    }
+  ]
+}

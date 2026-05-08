@@ -1,0 +1,46 @@
+{
+  "name": "BasePunk #2929",
+  "description": "10,000 unique pixel punks on Base.",
+  "image": "https://tess0416.github.io/cryptopunks-images/2929.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Rarity Rank",
+      "value": 6653,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Score",
+      "value": 142.9,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Attribute Count",
+      "value": 4,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Tassle Hat"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Horned Rim Glasses"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Wild Hair"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Front Beard"
+    }
+  ]
+}

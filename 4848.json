@@ -1,0 +1,46 @@
+{
+  "name": "BasePunk #4848",
+  "description": "10,000 unique pixel punks on Base.",
+  "image": "https://tess0416.github.io/cryptopunks-images/4848.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Male"
+    },
+    {
+      "trait_type": "Rarity Rank",
+      "value": 6055,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Score",
+      "value": 170.09,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Attribute Count",
+      "value": 4,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Front Beard Dark"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Bandana"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Straight Hair Dark"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Normal Beard"
+    }
+  ]
+}

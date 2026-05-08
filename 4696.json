@@ -1,0 +1,38 @@
+{
+  "name": "BasePunk #4696",
+  "description": "10,000 unique pixel punks on Base.",
+  "image": "https://tess0416.github.io/cryptopunks-images/4696.png",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Female"
+    },
+    {
+      "trait_type": "Rarity Rank",
+      "value": 8288,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Score",
+      "value": 92.42,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Rarity Tier",
+      "value": "Common"
+    },
+    {
+      "trait_type": "Attribute Count",
+      "value": 2,
+      "display_type": "number"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Regular Shades"
+    },
+    {
+      "trait_type": "Accessory",
+      "value": "Red Mohawk"
+    }
+  ]
+}
